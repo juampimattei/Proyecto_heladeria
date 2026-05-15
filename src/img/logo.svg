@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title>Logo Cono con 3 Bochas</title>
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="coneGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="scoopPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9A8D4"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="scoopMint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="scoopYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="highlight" cx="50%" cy="25%" r="40%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#bgGradient)"/>
+  <path d="M60 30c-18 0-32 14-32 32s14 32 32 32 32-14 32-32-14-32-32-32Z" fill="#FFFFFF" opacity="0.08"/>
+  <path d="M60 38c-12 0-22 10-22 22s10 22 22 22 22-10 22-22-10-22-22-22Z" fill="url(#scoopPink)"/>
+  <path d="M45 55c0-8 6-14 14-14s14 6 14 14-6 14-14 14-14-6-14-14Z" fill="url(#scoopMint)"/>
+  <path d="M60 75c-11 0-20 9-20 20h40c0-11-9-20-20-20Z" fill="url(#scoopYellow)"/>
+  <circle cx="50" cy="42" r="5" fill="url(#highlight)" opacity="0.9"/>
+  <circle cx="62" cy="48" r="4" fill="url(#highlight)" opacity="0.8"/>
+  <path d="M48 90l24-40 24 40H48Z" fill="url(#coneGradient)"/>
+  <path d="M54 90l12-20 12 20" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M52 96l16-24 16 24" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <text x="60" y="114" text-anchor="middle" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#fff">GP</text>
+</svg>
